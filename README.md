@@ -129,6 +129,14 @@ Dedicated engines engineered specifically for matching records across banks, pay
 - ⚡ **Reconciliation Highlights**: Clear separation of timing differences, amount mismatches, splits, and unmatched exceptions.
 - 📜 **License**: MIT
 
+### [Reconcile](https://github.com/israeldi/reconcile-csv-review-trial) [![GitHub stars](https://img.shields.io/github/stars/israeldi/reconcile-csv-review-trial?style=social&color=white)](https://github.com/israeldi/reconcile-csv-review-trial/stargazers)
+
+- 🚀 **Core Focus**: Local browser review of independent invoice and payment tables with shared exact reference IDs; accepts XLSX, CSV, TSV and pasted spreadsheet tables.
+- ⚡ **Reconciliation Highlights**: Shows missing references, duplicates and amount/currency differences beside original rows; exports evidence and review settings. Duplicates stay grouped for manual review; pooled payments are not allocated.
+- 📜 **License**: Apache-2.0; the free source is editable, including its interface row limit.
+- 💵 **Pricing / Free Limits**: The [free trial](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) supports 25 selected data rows per source. The optional [prepared standalone download](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) starts at US$9 once and supports up to 10,000 selected rows per source. Both editions limit each file or pasted input to 5 MiB and selected tables to 100 columns; workbook-inspection limits also apply.
+- 🏢 **Company Size**: Creator-maintained project; headcount, revenue and valuation not disclosed.
+
 ---
 
 ## 🧩 Open-Source Accounting, ERP & Financial Management Platforms
