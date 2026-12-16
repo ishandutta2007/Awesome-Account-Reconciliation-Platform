@@ -129,6 +129,11 @@ Dedicated engines engineered specifically for matching records across banks, pay
 - ⚡ **Reconciliation Highlights**: Clear separation of timing differences, amount mismatches, splits, and unmatched exceptions.
 - 📜 **License**: MIT
 
+### [Kit: Supplier statement and AP balance bridge](https://github.com/chcbz/kit) [![GitHub stars](https://img.shields.io/github/stars/chcbz/kit?style=social&color=white)](https://github.com/chcbz/kit/stargazers)
+- 🚀 **Core Focus**: [Local browser worksheet check](https://kit.chcbz.net/tools/supplier-ap-balance-bridge-review/) for one supplier statement and one accounts payable ledger summary in the same currency and period.
+- ⚡ **Reconciliation Highlights**: Recomputes both closing balances and flags differences in gross credits and payments even when they cancel out. Two summary rows only; no transaction matching.
+- 📜 **License**: MIT. Independent solo project (no published financials). Free ($0), no trial or account required.
+
 ---
 
 ## 🧩 Open-Source Accounting, ERP & Financial Management Platforms
